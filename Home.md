@@ -8,7 +8,11 @@ Les premières notes de cours seront mises à disposition après la séance du 2
 
 La difficulté des exercices est notée de 1 à 3 étoiles. Les exercices à 3 étoiles représentent un défi supérieur à ce qui est normalement attendu dans ce cours: pas d'inquiétude si ne trouvez pas la solution.
 
-* [TD1](https://simon-robillard.net/prog_fonctionnelle/td1.pdf) 
+* [TD1](https://simon-robillard.net/prog_fonctionnelle/td1.pdf)
+
+# TP
+
+Le code des TP est disponible sur ce dépôt Git. Consultez le fichier README pour bien démarrer.
 
 # Mini-projets
 
