@@ -1,11 +1,11 @@
 # Notes de cours
 
-* [Slides cours n°1](https://simon-robillard.net/prog_fonctionnelle/slides.pdf)
-* [Notes cours n°2](https://simon-robillard.net/prog_fonctionnelle/notes2.pdf) à lire pour la séance du 03/02
+* [Slides du cours n°1](https://simon-robillard.net/prog_fonctionnelle/slides.pdf)
+* [Notes du cours n°2](https://simon-robillard.net/prog_fonctionnelle/notes2.pdf) à lire pour la séance du 03/02
 
 # Fiches de TD
 
-La difficulté des exercices est notée de 1 à 3 étoiles. Les exercices à 3 étoiles représentent un défi supérieur à ce qui est normalement attendu dans ce cours: pas d'inquiétude si ne trouvez pas la solution.
+La difficulté des exercices est notée de 1 à 3 étoiles. Les exercices à 3 étoiles représentent un défi supérieur à ce qui est normalement attendu dans ce cours: pas d'inquiétude si vous ne trouvez pas la solution.
 
 * [TD1](https://simon-robillard.net/prog_fonctionnelle/td1.pdf)
 
