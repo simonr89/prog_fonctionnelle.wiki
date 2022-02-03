@@ -8,6 +8,7 @@
 La difficulté des exercices est notée de 1 à 3 étoiles. Les exercices à 3 étoiles représentent un défi supérieur à ce qui est normalement attendu dans ce cours: pas d'inquiétude si vous ne trouvez pas la solution.
 
 * [TD1](https://simon-robillard.net/prog_fonctionnelle/td1.pdf)
+* [TD2](https://simon-robillard.net/prog_fonctionnelle/td2.pdf)
 
 # TP
 
