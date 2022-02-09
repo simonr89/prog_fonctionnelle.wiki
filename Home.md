@@ -2,7 +2,8 @@
 
 * [Slides du cours n°1](https://simon-robillard.net/prog_fonctionnelle/slides.pdf)
 * [Notes du cours n°2](https://simon-robillard.net/prog_fonctionnelle/notes2.pdf) [erratum du 3/02: la figure 2 contenait une erreur (dans la règle concernant les lambda-abstractions) qui est désormais corrigée]
-* [Notes du cours n°3](https://simon-robillard.net/prog_fonctionnelle/notes3.pdf) à lire pour la séance du 9/02
+* [Notes du cours n°3](https://simon-robillard.net/prog_fonctionnelle/notes3.pdf)
+* [Notes du cours n°4](https://simon-robillard.net/prog_fonctionnelle/notes4.pdf) à lire pour la séance du 16/02
 
 # Fiches de TD
 
