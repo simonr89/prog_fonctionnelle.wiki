@@ -4,7 +4,8 @@
 * [Notes du cours n°2](https://simon-robillard.net/prog_fonctionnelle/notes2.pdf) [erratum du 3/02: la figure 2 contenait une erreur (dans la règle concernant les lambda-abstractions) qui est désormais corrigée]
 * [Notes du cours n°3](https://simon-robillard.net/prog_fonctionnelle/notes3.pdf)
 * [Notes du cours n°4](https://simon-robillard.net/prog_fonctionnelle/notes4.pdf)
-* [Notes du cours n°5](https://simon-robillard.net/prog_fonctionnelle/notes5.pdf) à lire pour la séance du 23/02
+* [Notes du cours n°5](https://simon-robillard.net/prog_fonctionnelle/notes5.pdf) [erratum du 03/03: la définition de sumUpToTR2 faisait appel à la fonction `aux` avant et après sa définition]
+* [Notes du cours n°6](https://simon-robillard.net/prog_fonctionnelle/notes6.pdf) à lire pour la séance du 09/03
 
 # Fiches de TD
 
