@@ -26,7 +26,7 @@ Le code des TP est disponible sur ce dépôt Git. Consultez le fichier README po
 
 * Le mini-projet est à réaliser en groupe de 1 à 3 étudiants.
 * Pour déclarer un groupe, envoyez un mail indiquant le nom des membre du groupe et le sujet choisi. Le mail est à envoyer à simon.robillard@umont___.fr, en mettant en copie les membres du groupe.
-* Les groupes devront être constitué, et les sujets choisis, **avant la séance du 9 mars**.
+* Les groupes devront être constitué, et les sujets choisis, avant la séance du 9 mars.
 * Vous devez choisir un projet parmi ceux-listés ci-dessous (à venir). Plusieurs groupes peuvent travailler sur le même sujet. Il est aussi possible de proposer un sujet de programmation de votre choix, sous réserve d'acceptation. Si vous avez une idée de sujet, discutez en avec moi suffisamment tôt.
 * La coopération et la discussion entre groupes sont encouragées. Le partage de code est en revanche **strictement interdit** et comptera comme du plagiat pour les deux groupes impliqués.
 * Le projet est à rendre avant le **vendredi 25 mars 2022 à 18h00**
