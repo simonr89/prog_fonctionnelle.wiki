@@ -5,7 +5,8 @@
 * [Notes du cours n°3](https://simon-robillard.net/prog_fonctionnelle/notes3.pdf)
 * [Notes du cours n°4](https://simon-robillard.net/prog_fonctionnelle/notes4.pdf)
 * [Notes du cours n°5](https://simon-robillard.net/prog_fonctionnelle/notes5.pdf) [erratum du 03/03: la définition de sumUpToTR2 faisait appel à la fonction `aux` avant et après sa définition]
-* [Notes du cours n°6](https://simon-robillard.net/prog_fonctionnelle/notes6.pdf) à lire pour la séance du 09/03
+* [Notes du cours n°6](https://simon-robillard.net/prog_fonctionnelle/notes6.pdf)
+* pas de cours à lire ni de QCM pour la séance du 16/03
 
 # Fiches de TD
 
@@ -13,7 +14,7 @@ La difficulté des exercices est notée de 1 à 3 étoiles. Les exercices à 3 �
 
 * [TD1](https://simon-robillard.net/prog_fonctionnelle/td1.pdf)
 * [TD2](https://simon-robillard.net/prog_fonctionnelle/td2.pdf)
-* [TD5](https://simon-robillard.net/prog_fonctionnelle/td5.pdf) (séance du 23/02)
+* [TD5](https://simon-robillard.net/prog_fonctionnelle/td5.pdf)
 
 # TP
 
@@ -28,6 +29,8 @@ Le code des TP est disponible sur ce dépôt Git. Consultez le fichier README po
 * Les groupes devront être constitué, et les sujets choisis, **avant la séance du 9 mars**.
 * Vous devez choisir un projet parmi ceux-listés ci-dessous (à venir). Plusieurs groupes peuvent travailler sur le même sujet. Il est aussi possible de proposer un sujet de programmation de votre choix, sous réserve d'acceptation. Si vous avez une idée de sujet, discutez en avec moi suffisamment tôt.
 * La coopération et la discussion entre groupes sont encouragées. Le partage de code est en revanche **strictement interdit** et comptera comme du plagiat pour les deux groupes impliqués.
+* Le projet est à rendre avant le **vendredi 25 mars 2022 à 18h00**
+* Pour rendre le projet, envoyez un mail avec au choix le code source du projet en PJ, ou un lien vers un dépôt Github public où le projet sera stocké
 
 ## Sujets
 
