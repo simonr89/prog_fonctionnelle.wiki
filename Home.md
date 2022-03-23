@@ -44,5 +44,5 @@ Le code des TP est disponible sur ce dépôt Git. Consultez le fichier README po
 * Le projet se concentre sur les aspects fonctionnels de Scala, et ne devra pas utiliser les aspects impératifs. En particulier, l'usage des mots-clé `var`, `while`, `for`, ainsi que des structures de données mutables est interdit.
 * Vous pouvez utiliser les structures de données et les fonctions offertes par la bibliothèque standard, à l'exception de celles citées dans le point précédent.
 * Le code devra inclure un `main` qui donnera un exemple des différentes fonctionnalités implémentées.
-* Le rendu comprendra inclure un bref rapport (au format txt ou pdf) pour justifier vos choix d'implémentation.
+* Le rendu comprendra un bref rapport (au format txt ou pdf) pour justifier vos choix d'implémentation.
 * La notation prendra en compte la fonctionnalité et la qualité du code. La présence de tests unitaires pourra donner lieu à des points bonus.
